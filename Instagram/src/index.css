@@ -1,0 +1,43 @@
+.w-20{
+  width:20%;
+}
+
+.w-30{
+  width:30%;
+}
+
+.logo-text{
+  width:160px;
+}
+
+.bi{
+   margin-right:10px ;
+}
+
+.story{
+  height: 70px;
+}
+
+.dp{
+  height: 30px;
+  margin-top: 5px;
+  margin-right: 5px;
+}
+
+.image{
+    width:300px;
+}
+
+.gradient-border {
+  width:45px;
+  height:45px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background: linear-gradient(45deg, #9f0260, #e6683c, #b90b25);
+}
+
+.story-dp{
+  width: 40px;
+}

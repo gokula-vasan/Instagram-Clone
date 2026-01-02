@@ -1,0 +1,123 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "Gokul_02",
+      "name": "gokul",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    {
+      "id": "2",
+      "username": "Vasan_07",
+      "name": "vasan",
+      "profilePic": "https://randomuser.me/api/portraits/men/85.jpg"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=500&q=80",
+      "caption": "My first post ❤️",
+      "likes": 120,
+      "createdAt": "2025-01-01"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=500&q=80",
+      "caption": "Enjoying the day 🌞",
+      "likes": 98,
+      "createdAt": "2025-01-02"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "username": "gokul",
+      "text": "Nice pic 🔥"
+    },
+    {
+      "id": 2,
+      "postId": 2,
+      "username": "vaibav",
+      "text": "Awesome!"
+    },
+    {
+      "id": 3,
+      "postId": "1",
+      "username": "me",
+      "text": "very nice pic"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "Gokul_07",
+    "name": "gokul",
+    "profilePic": "https://randomuser.me/api/portraits/men/15.jpg"
+  },
+  "suggestions": [
+    {
+      "id": 1,
+      "username": "Gokul_02",
+      "name": "gokul",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    {
+      "id": 2,
+      "username": "Vasan_07",
+      "name": "vasan",
+      "profilePic": "https://randomuser.me/api/portraits/men/85.jpg"
+    },
+    {
+      "id": 3,
+      "username": "Bala_05",
+      "name": "bala",
+      "profilePic": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    {
+      "id": 4,
+      "username": "Sanjay_01",
+      "name": "sanjay",
+      "profilePic": "https://randomuser.me/api/portraits/men/44.jpg"
+    }
+  ],
+  "stories": [
+    {
+      "id": 1,
+      "userId": 1,
+      "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=600&fit=crop"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400&h=600&fit=crop"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&h=600&fit=crop"
+    }
+  ],
+  "followers": [
+    {
+      "id": 3,
+      "username": "Bala_05",
+      "name": "bala",
+      "profilePic": "https://randomuser.me/api/portraits/men/11.jpg"
+    },
+    {
+      "id": 4,
+      "username": "Sanjay_01",
+      "name": "sanjay",
+      "profilePic": "https://randomuser.me/api/portraits/men/44.jpg"
+    },
+    {
+      "id": "cd4a",
+      "username": "Gokul_02",
+      "name": "gokul",
+      "profilePic": "https://randomuser.me/api/portraits/men/32.jpg"
+    }
+  ]
+}
